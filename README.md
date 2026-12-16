@@ -11,7 +11,7 @@ Painel interativo desenvolvido no **Power BI** para acompanhar o desempenho de f
 - **Chuva Total (mm):** monitoramento do volume acumulado de precipitação por cidade e estado.
 - **Dias Improdutivos Estimados:** cálculo do impacto climático nas horas paradas de cada frente de obra.
 - **Tendência Diária:** evolução da produtividade executada ao longo do período analisado.
-- **Letreiro Dinâmico (Scroller):** acompanhamento rápido dos indicadores e informações principais no topo do painel.
+- **Letreiro Dinâmico (Scroller):** podendo ser o acompanhamento rápido dos indicadores e informações principais no topo do painel.
 
 ## Tecnologias e Recursos Aplicados
 - **Power BI Desktop:** construção do layout, storytelling visual e paleta de cores corporativa.
